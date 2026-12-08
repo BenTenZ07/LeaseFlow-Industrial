@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LeaseFlow Industrial | Operations Center</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-icon">LF</div><div><b>LEASEFLOW</b><small>INDUSTRIAL SYSTEMS</small></div></div>
+    <div class="nav-label">WORKSPACE</div>
+    <div class="nav active">◈ &nbsp; Operations overview</div>
+    <div class="nav">⌘ &nbsp; Sensor network</div>
+    <div class="nav">▤ &nbsp; Telemetry analytics</div>
+    <div class="nav">⚑ &nbsp; Event intelligence</div>
+    <div class="sidebar-bottom"><span class="pulse"></span> LOCAL SIMULATION<br><small>UDP · PORT 6767</small></div>
+  </aside>
+
+  <main>
+    <header>
+      <div><div class="eyebrow">INDUSTRIAL NETWORK / CONTROL CENTER</div><h1>Operations overview</h1><p>Real-time sensor coordination and IP lease monitoring</p></div>
+      <div class="header-right"><span class="live"><i></i> LIVE MONITORING</span><span id="clock">--:--:--</span></div>
+    </header>
+
+    <section class="stats">
+      <article class="stat"><span>ACTIVE SENSORS</span><strong id="active">—</strong><small>Registered network devices</small></article>
+      <article class="stat"><span>NETWORK STATUS</span><strong class="good" id="network">—</strong><small>UDP sensor transport</small></article>
+      <article class="stat"><span>ACTIVE ALERTS</span><strong id="alerts">—</strong><small>Threshold violations</small></article>
+      <article class="stat"><span>LEASE DURATION</span><strong>02:00</strong><small>Inactivity timeout</small></article>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head"><div><h2>Sensor network topology</h2><p>Server-mediated telemetry coordination</p></div><span class="tag">UDP NETWORK</span></div>
+      <div class="topology">
+        <div class="node server-node"><div class="node-icon">▣</div><b>LEASEFLOW SERVER</b><small>192.168.10.1 · UDP 6767</small><span class="node-state">● ONLINE</span></div>
+        <div class="connections"><div></div><div></div><div></div></div>
+        <div class="nodes" id="nodes">
+          <div class="empty">Waiting for sensor data…</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="panel">
+        <div class="panel-head"><div><h2>Sensor telemetry</h2><p>Latest readings received by the server</p></div><span class="tag">LIVE DATA</span></div>
+        <div class="table-wrap"><table><thead><tr><th>SENSOR</th><th>TYPE</th><th>IP ADDRESS</th><th>READING</th><th>STATUS</th><th>CONTROL</th></tr><tr><th>SENSOR</th><th>TYPE</th><th>IP ADDRESS</th><th>READING</th><th>STATUS</th></tr></thead><tbody id="sensorRows"><tr><td colspan="5">Waiting for data…</td></tr></tbody></table></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><div><h2>Lease monitor</h2><p>Time remaining before expiry</p></div></div>
+        <div id="leases" class="leases"><div class="empty">Waiting for leases…</div></div>
+      </div>
+    </section>
+
+    <section class="grid bottom-grid">
+      <div class="panel">
+        <div class="panel-head"><div><h2>Telemetry trends</h2><p>Recent readings · latest samples</p></div></div>
+        <div id="charts" class="charts"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><div><h2>Event intelligence</h2><p>Recent network and sensor events</p></div><span class="tag">EVENT LOG</span></div>
+        <div id="events" class="events"><div class="empty">No events received yet.</div></div>
+      </div>
+    </section>
+    <footer>LEASEFLOW INDUSTRIAL 3.0 <span>SIMULATED DHCP · INDUSTRIAL SENSOR COORDINATION</span></footer>
+  </main>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
